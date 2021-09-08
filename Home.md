@@ -1,7 +1,7 @@
 Welcome to the Kraken-Optical-Simulator wiki!
 
 # Kraken-Optical-Simulator (KrakenOS)         
-![GitHub Logo](/images/00.png)
+![GitHub Logo](https://github.com/Garchupiter/Kraken-Optical-Simulator/blob/main/images/00.png)
 
 ## Python - Exact ray tracing library 
 
@@ -164,7 +164,7 @@ for i in range(0, len(x)):
 Kos.display3d(Doblete, Rays,2)
 ```
 
-![GitHub Logo](/images/01.png)
+![GitHub Logo](https://github.com/Garchupiter/Kraken-Optical-Simulator/blob/main/images/01.png)
 
 
 
@@ -174,7 +174,7 @@ Or for 2D plotting
 Kos.display2d(Doblete, Rays,0,1)
 ```
 
-![GitHub Logo](/images/03.png)
+![GitHub Logo](https://github.com/Garchupiter/Kraken-Optical-Simulator/blob/main/images/03.png)
 
 
 
